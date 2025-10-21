@@ -1,0 +1,235 @@
+/* 1. Reset margin i padding, box-sizing */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* 2. Body tipografia, font-size i color */
+body {
+    font-family: Arial, sans-serif;
+    font-size: 1em;
+    color: #333;
+}
+
+/* 3. Header principal */
+.main-header {
+    background-color: #333;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+/* 4. Secció home amb fons i text centrat */
+#home {
+    background: url('https://images.unsplash.com/photo-1506748686214-e9df14d4d9d0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=MnwzNjUyOXwwfDF8c2VhcmNofDJ8fGhldXxlbnwwfHx8fDE2Njg4NzIzOTI&ixlib=rb-1.2.1&q=80&w=100') no-repeat center center/cover;
+    color: white;
+    padding: 100px 20px;
+    text-align: center;
+}
+
+/* 5. Botons CTA */
+button.cta {
+    background-color: #ff6347;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 1.2em;
+    cursor: pointer;
+}
+
+button.cta::before {
+    content: '🔥 ';
+}
+
+button.cta::after {
+    content: ' ⚡';
+}
+
+/* 6. Inputs i textarea amb padding, width i border */
+input,
+textarea {
+    border: 1px solid #ccc;
+    padding: 10px;
+    width: 100%;
+}
+
+/* 7. Inputs email border color */
+input[type="email"] {
+    border-color: #007BFF;
+}
+
+/* 8. Enllaços amb https */
+a[href^="https"] {
+    color: #ff6347;
+    text-decoration: underline;
+}
+
+/* 9. Margen inferior en h1 i h2 */
+h1,
+h2 {
+    margin-bottom: 20px;
+}
+
+/* 10. Hover enllaços */
+a:hover {
+    color: #007BFF;
+    text-decoration: none;
+}
+
+/* 11. Enllaços actius */
+a:active {
+    color: #ff6347;
+}
+
+/* 12. Focus en inputs i textarea */
+input:focus,
+textarea:focus {
+    outline: 2px solid #007BFF;
+}
+
+/* 13. Botons deshabilitats */
+button:disabled {
+    background-color: #ccc;
+    color: #666;
+    cursor: not-allowed;
+}
+
+button.cta:disabled:hover {
+    background-color: #999;
+    cursor: not-allowed;
+}
+
+/* 14,15,16. Llistes desordenades */
+ul li:first-child {
+    font-weight: bold;
+}
+
+ul li:last-child {
+    font-style: italic;
+  
+}
+
+ul li:nth-child(3) {
+    background-color: #f4f4f4;
+    
+}
+
+ul li:nth-child(odd) {
+    background-color: #f9f9f9;
+}
+
+/* 17,18. Paràgrafs primers i segons */
+p:first-of-type {
+    font-size: 1.4em;
+    font-weight: bold;
+}
+
+p:nth-of-type(2) {
+    color: #007BFF;
+}
+
+/* 19. Product-item margin */
+.product-item+.product-item {
+    margin-left: 30px;
+}
+
+.product-item~.product-item {
+    margin-left: 30px;
+}
+
+/* 20. Primera lletra paràgrafs especials */
+p.primera-letra::first-letter {
+    font-size: 2em;
+    color: #ff6347;
+}
+
+/* 23. Team member */
+.team .team-member {
+    display: inline-block;
+    margin: 20px;
+    text-align: center;
+}
+
+/* 24,25. Navbar ul i li */
+.main-header>nav>ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+}
+
+.main-header>nav>ul>li {
+    margin: 0 15px;
+}
+
+/* 28. Enllaços visitats */
+a:visited {
+    color: #999;
+}
+
+/* 30. Hover del primer fill de llista dins nav */
+.main-header>nav>ul>li:first-child>a:hover {
+    color: #ff6347;
+    font-weight: bold;
+}
+
+/* 31. Afegir contingut després de h1 dins home */
+#home h1::after {
+    content: " ¡Visítanos!";
+    color: #ff6347;
+}
+
+/* 32. Product-items imparell dins featured-products */
+.featured-products>.product-grid>.product-item:nth-child(odd) {
+    background-color: #f9f9f9;
+    padding: 10px;
+}
+
+/* 33. Placeholder blau cursiva al focus dins contact-form */
+.contact-form input:focus::placeholder,
+.contact-form textarea:focus::placeholder {
+    color: #007BFF;
+    font-style: italic;
+}
+
+/* 34. Icona càmera abans enllaços Instagram */
+.social-media li a[href*="instagram"]::before {
+    content: "📷 ";
+    font-size: 1.2em;
+}
+
+/* 35. Footer sense br */
+footer:not(:has(br)) {
+    background-color: #333;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+/* 36. Botons sense classe cta */
+button:not(.cta) {
+    border: 2px dashed black;
+}
+
+/* 37. Divs buits visibles */
+div:empty {
+    width: 30px;
+    height: 30px;
+    /* background-color: yellow; */
+
+
+}
+.team {
+    display: flex;
+    flex-direction: column-reverse;
+
+    /* inverser les éléments */
+}
+.main-footer .cta {
+    margin-bottom: 20px;
+
+   
+    /* espace en dessous du bouton */
+ 
+ 
+}
